@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "aquaview: Python SDK for the AQUAVIEW oceanographic and environmental data catalog"
+type: software
+version: 0.5.0
+license: MIT
+repository-code: "https://github.com/AQUAVIEW-DAH/aquaview-py"
+url: "https://aquaview.org"
+authors:
+  - given-names: Sarah
+    family-names: Mirza
+    affiliation: "University of Southern Mississippi"
+  - given-names: Mandip
+    family-names: Adhikari
+    affiliation: "University of Southern Mississippi"
+  - given-names: Safak
+    family-names: Yamali
+  - given-names: Joshua B.
+    family-names: Hill
+    affiliation: "University of Southern Mississippi"
+    orcid: "https://orcid.org/0000-0002-1948-9411"
+  - given-names: Henry L.
+    family-names: Jones
+    affiliation: "University of Southern Mississippi"
+    orcid: "https://orcid.org/0000-0002-5610-8825"
+keywords:
+  - oceanography
+  - STAC
+  - data catalog
+  - NOAA
